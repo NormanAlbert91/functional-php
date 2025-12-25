@@ -1,0 +1,50 @@
+services:
+    -
+        class: Na\FunctionalPhp\Rules\ImmutableVariableRule
+        tags:
+            - phpstan.rules.rule
+
+    -
+        class: Na\FunctionalPhp\Rules\NoLoopRule
+        tags:
+            - phpstan.rules.rule
+
+    -
+        class: Na\FunctionalPhp\Rules\NoMutatingArrayFunctionsRule
+        tags:
+            - phpstan.rules.rule
+
+    -
+        class: Na\FunctionalPhp\Rules\NoGlobalStateRule
+        tags:
+            - phpstan.rules.rule
+
+    -
+        class: Na\FunctionalPhp\Rules\NoVoidReturnRule
+        tags:
+            - phpstan.rules.rule
+
+    -
+        class: Na\FunctionalPhp\Rules\NoEchoRule
+        tags:
+            - phpstan.rules.rule
+
+    -
+        class: Na\FunctionalPhp\Rules\NoReferenceParameterRule
+        tags:
+            - phpstan.rules.rule
+
+    -
+        class: Na\FunctionalPhp\Rules\NoStaticPropertyRule
+        tags:
+            - phpstan.rules.rule
+
+    -
+        class: Na\FunctionalPhp\Rules\NoNonDeterministicFunctionsRule
+        tags:
+            - phpstan.rules.rule
+
+    -
+        class: Na\FunctionalPhp\Rules\RequireReadonlyClassRule
+        tags:
+            - phpstan.rules.rule
